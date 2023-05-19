@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/vinicius4006/RSA2/assets/28130158/131aa9cd-3b30-46e1-8dc9-f1d19988ef63" >
+<img src="https://github.com/vinicius4006/RSA2/assets/28130158/131aa9cd-3b30-46e1-8dc9-f1d19988ef63" width="600">
 <p/>
 
 # Quem somos
