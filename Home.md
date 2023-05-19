@@ -6,8 +6,10 @@
 
 Os discentes [Benjamim Borges](https://github.com/BenjamimBorges) , [Elvis Rodrigues](https://github.com/Elvis-Almeida) , [Vinicius França](https://github.com/vinicius4006) e [Wenderson Melo](https://github.com/wendersoon)
 
-
-
 # Objetivo
+
+Nosso objetivo é construir um RSA capaz de cifrar e decifrar algum texto, número seja ele qual for.
+
+
 
 
