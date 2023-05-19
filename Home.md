@@ -16,6 +16,8 @@ Nosso objetivo é construir um RSA capaz de cifrar e decifrar algum texto, núme
 
 Calma jovem mancebo, vamos explicar no decorrer dos tópicos.
 
+Então juntos vamos aprender a criptografar e descriptografar uma mensagem.
+
 
 
 
