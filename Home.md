@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://github.com/vinicius4006/RSA2/assets/28130158/fde2aedb-af87-47da-a90c-0c8c0168ca9d" >
+<p/>
+
 # Quem somos
 
 Os discentes [Benjamim Borges](https://github.com/BenjamimBorges) , [Elvis Rodrigues](https://github.com/Elvis-Almeida) , [Vinicius França](https://github.com/vinicius4006) e [Wenderson Melo](https://github.com/wendersoon)
