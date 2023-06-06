@@ -8,7 +8,7 @@ Essa wiki documenta todo o funcionanamento do método de criptografia RSA feito 
 
 # Objetivo
 
-Nosso objetivo é implementar um algoritmo RSA no qual possamos criptografar e descriptografar textos e números e após isso implemetar em um chat simples utilizando o protocolo UDP. Queremos garantir a segurança e a confidencialidade das mensagens trocadas entre os usuários, aplicando o poderoso algoritmo de criptografia RSA para proteger os dados transmitidos.
+Nosso objetivo é implementar um algoritmo RSA no qual possamos criptografar e descriptografar textos e números e após isso implementar em um chat simples utilizando o protocolo UDP, assim criando uma aplicação de comunicação que garante a segurança e a confidencialidade das mensagens trocadas entre os usuários, aplicando o poderoso algoritmo de criptografia RSA para proteger os dados transmitidos.
 
 ### **Espera um pouco, RSA?**
 
