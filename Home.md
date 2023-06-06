@@ -12,8 +12,6 @@ Nosso objetivo é construir um RSA capaz de cifrar e decifrar algum texto, núme
 
 > Espera um pouco, RSA?
 
-![what-is](https://github.com/vinicius4006/RSA2/assets/28130158/d75035ac-1269-4e3d-8fcb-0c38ff7bf3f1)
-
 Calma jovem mancebo, vamos explicar no decorrer dos tópicos.
 
 Então juntos vamos aprender a criptografar e descriptografar uma mensagem.
