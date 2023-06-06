@@ -12,10 +12,6 @@ Essa wiki documenta todo o funcionanamento do método de criptografia RSA feito 
 
 Nosso objetivo é implementar um algoritmo RSA no qual possamos criptografar e descriptografar textos e números e após isso implementar em um chat simples utilizando o protocolo UDP, assim criando uma aplicação de comunicação que garante a segurança e a confidencialidade das mensagens trocadas entre os usuários, aplicando o poderoso algoritmo de criptografia RSA para proteger os dados transmitidos.
 
-<h3> Espera um pouco, RSA? </h3>
-
-Calma jovem mancebo, vamos explicar no decorrer dos tópicos. Então juntos vamos aprender a criptografar e descriptografar uma mensagem.
-
 
 
 
