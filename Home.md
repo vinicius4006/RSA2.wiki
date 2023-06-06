@@ -4,7 +4,9 @@
 
 # Quem somos
 
-Essa wiki documenta todo o funcionanamento do método de criptografia RSA feito em Python, projeto proposto pelo professor [Paulo Henrique Sousa Barbosa](https://github.com/agenteph) na disciplina de Sistemas Distribuídos do curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA). Projeto feito pelos discentes [Benjamim Borges(https://github.com/BenjamimBorges) , [Elvis Rodrigues](https://github.com/Elvis-Almeida) , [Vinicius França(https://github.com/vinicius4006) e [Wenderson Melo](https://github.com/wendersoon)
+Essa wiki documenta todo o funcionanamento do método de criptografia RSA feito em Python, projeto proposto pelo professor [Paulo Henrique Sousa Barbosa](https://github.com/agenteph) na disciplina de Sistemas Distribuídos do curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA). Projeto feito pelos discentes 
+[Benjamim Borges](https://github.com/BenjamimBorges) , [Elvis Rodrigues](https://github.com/Elvis-Almeida) , 
+[Vinicius França](https://github.com/vinicius4006) e [Wenderson Melo](https://github.com/wendersoon)
 
 # Objetivo
 
